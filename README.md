@@ -151,6 +151,8 @@ py multiplesearch.pyw
 python3 multiplesearch.pyw
 ```
 
+> [!NOTE]
+> If you use Windows, you can download an executable file at https://github.com/vynzx/MultipleSearch/releases.
 ---
 
 ## Dependencies
