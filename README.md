@@ -121,7 +121,7 @@ Make sure Python is available from your terminal.
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MultipleSearch.git
+git clone https://github.com/vynzx/MultipleSearch.git
 cd MultipleSearch
 ```
 
